@@ -1,0 +1,32 @@
+{
+    "model_name": "/mnt/models/Qwen__Qwen2.5-1.5B-Instruct/main",
+    "generator_checkpoint_path":  "/mnt/volumes/ss-sai-bd-ga/yanggaobin/code/MiMo-Audio-Tokenizer/results/audio_text_qwen2_stage2_spk_mimo_nocomitloss_no_recwav_cur_melloss_40lambda_from_stag1/MimoTokenizer_stage2_best_dev.pt",
+    "results_folder": "./results/audio_text_qwen2_stage2_spk_mimo_nocomitloss_no_recwav_cur_melloss_40lambda_from_stag1",
+    "train_wav_scp_path": "/mnt/volumes/ss-sai-bd-ga/yanggaobin/code/MiMo-Audio-Tokenizer/mimo_audio_tokenizer/dataset/train/wav.scp",
+    "train_text_path": "/mnt/volumes/ss-sai-bd-ga/yanggaobin/code/MiMo-Audio-Tokenizer/mimo_audio_tokenizer/dataset/train/text",
+    "dev_wav_scp_path": "/mnt/volumes/ss-sai-bd-ga/yanggaobin/code/MiMo-Audio-Tokenizer/mimo_audio_tokenizer/dataset/dev/wav.scp",
+    
+    "batch_size": 3,
+    "epochs": 10,
+    "learning_rate": 1e-4,
+    "generator_learning_rate": 6e-5,
+    "discriminator_lr": 2e-5,
+    "wd": 1e-2,
+    "betas": [0.9, 0.999],
+    "gradient_accumulation_steps": 1,
+    
+    "sample_rate": 24000,
+    "split_batches": false,
+    "drop_last": true,
+    "num_workers": 4,
+    "max_wav_length": 96000,
+
+    "log_steps": 100,
+    "save_model_steps": 2500,
+    "num_ckpt_keep": 2,
+    "showpiece_num": 4,
+    
+    "fm_loss_lambda": 2.0,
+    "recon_loss_lambda": 40.0,
+    "adv_loss_lambda": 1.0
+}
